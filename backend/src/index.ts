@@ -10,7 +10,7 @@ import { allowedOrigins } from "./lib/cors.js";
 
 dotenv.config();
 
-const PORT = process.env.PORT || 5001;
+const PORT = process.env.PORT || https://pingme-bics.onrender.com/ ;
 
 app.use(express.json({ limit: "16mb" }));
 app.use(cookieParser());
